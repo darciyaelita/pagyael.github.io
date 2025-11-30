@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Zenthara: El Universo de Yael</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #f0f0f0;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      animation: fondo 20s infinite alternate;
+    }
+    @keyframes fondo {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+    header {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 20px #00ffe7;
+    }
+    h1 {
+      margin: 0;
+      font-size: 3em;
+      color: #00ffe7;
+      animation: brillar 2s infinite alternate;
+    }
+    @keyframes brillar {
+      from { text-shadow: 0 0 10px #00ffe7; }
+      to { text-shadow: 0 0 20px #00ffe7, 0 0 30px #00d1ff; }
+    }
+    section {
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #00d1ff;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 15px #00d1ff;
+    }
+    .boton {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background-color: #00d1ff;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 1em;
+      transition: background-color 0.3s;
+    }
+    .boton:hover {
+      background-color: #00aacc;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Música -->
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-slowmotion.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <h1>🌌 Zenthara: El Universo de Yael</h1>
+  </header>
+
+  <section>
+    <h2>📖 Historia del Planeta</h2>
+    <p>Zenthara nació del corazón de una supernova. Su atmósfera brilla con tonos turquesa y púrpura, y sus mares flotan en el aire.</p>
+    <img src=".html/zenthara.jpg" alt="Vista de Zenthara">
+  </section>
+
+  <section>
+    <h2>🧬 Habitantes</h2>
+    <ul>
+      <li><strong>Luminaris:</strong> Seres de energía pura.</li>
+      <li><strong>Terrak:</strong> Guardianes de piedra.</li>
+      <li><strong>Virelians:</strong> Científicos anfibios.</li>
+    </ul>
+    <img src=".html/habitantes.jpg" alt="Habitantes de Zenthara">
+  </section>
+
+  <section>
+    <h2>🗺 Regiones Destacadas</h2>
+    <img src=".html/selva.jpg" alt="Selva de Cristal">
+  </section>
+
+  <section>
+    <h2>🛰 Tecnología Avanzada</h2>
+    <img src=".html/tecnologia.jpg" alt="Tecnología">
+  </section>
+
+  <section>
+    <h2>📜 Leyendas del Cosmos</h2>
+    <img src=".html/leyenda.jpg" alt="Leyendas">
+  </section>
+
+  <section style="text-align: center;">
+    <h2>📚 Enciclopedia Zenthara</h2>
+    <a href="enciclopedia.html" class="boton">Entrar</a>
+  </section>
+
+  <footer>
+    © 2025 Yael | La Creadora del Mundo de Zenthara
+  </footer>
+
+</body>
+</html>
